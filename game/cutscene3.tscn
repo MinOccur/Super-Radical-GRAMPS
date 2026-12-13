@@ -1,0 +1,471 @@
+[gd_scene format=3 uid="uid://ddmi6mqlx0ciy"]
+
+[ext_resource type="Texture2D" uid="uid://do63bbyo2r3nm" path="res://sprite/Cutscenes/Cutscene3/cut1.png" id="1_sjd2v"]
+[ext_resource type="Texture2D" uid="uid://o4c10fohpcpv" path="res://sprite/Cutscenes/Cutscene3/cut2_1 (1).png" id="2_0j7l7"]
+[ext_resource type="Texture2D" uid="uid://bxl2dt5ywmjpp" path="res://sprite/Cutscenes/Cutscene3/cut2_1fixed.png" id="3_73aj7"]
+[ext_resource type="Texture2D" uid="uid://dpkvfsu16mf0n" path="res://sprite/Cutscenes/Cutscene3/cut2_2 (1).png" id="4_5nu0j"]
+[ext_resource type="Texture2D" uid="uid://b0pwymoucpv46" path="res://sprite/Cutscenes/Cutscene3/cut3_2fixed.png" id="5_dt54q"]
+[ext_resource type="Texture2D" uid="uid://cd8npv1lv3l56" path="res://sprite/Cutscenes/Cutscene3/cut3_1.png" id="6_ibip4"]
+[ext_resource type="Texture2D" uid="uid://b5g73k5o73xts" path="res://sprite/Cutscenes/Cutscene3/cut4_1.png" id="7_txj3h"]
+[ext_resource type="Texture2D" uid="uid://c61w7xksfxsp3" path="res://sprite/Cutscenes/Cutscene3/cut4_2.png" id="8_0642d"]
+[ext_resource type="Texture2D" uid="uid://2grbrmmdni6h" path="res://sprite/Cutscenes/Cutscene3/cut5_1.png" id="9_llbu8"]
+[ext_resource type="Texture2D" uid="uid://cvlacawg7772t" path="res://sprite/Cutscenes/Cutscene3/cut5_2.png" id="10_1jqek"]
+[ext_resource type="Texture2D" uid="uid://c6kkaq7uehccg" path="res://sprite/Cutscenes/Cutscene3/cut5_3.png" id="11_dm620"]
+[ext_resource type="Texture2D" uid="uid://dililpx7twst5" path="res://sprite/Cutscenes/Cutscene3/cut5_4.png" id="12_k5oc1"]
+[ext_resource type="Texture2D" uid="uid://gr8h21es7iyo" path="res://sprite/Cutscenes/Cutscene3/cut5_5.png" id="13_w5ehh"]
+[ext_resource type="Texture2D" uid="uid://cpb0fka5e8pa4" path="res://sprite/Cutscenes/Cutscene3/cut6.png" id="14_ix33r"]
+[ext_resource type="Script" uid="uid://deynn3vf568g3" path="res://scripts/Animation/animation_player3.gd" id="15_mxjdl"]
+[ext_resource type="Script" uid="uid://bn3c44p8bnwxd" path="res://scripts/Animation/fade_in2.gd" id="16_ch70d"]
+
+[sub_resource type="Animation" id="Animation_qdjl1"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("1:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [true]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("2:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("3:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("4:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("5:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("6:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 1,
+"values": [false]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("2/Cut22(1):position")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("3/Cut31:position")
+tracks/7/interp = 1
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-16, 0)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("4/Cut42:position")
+tracks/8/interp = 1
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-8.600006, 19.349998)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("5/Cut55:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-42, 34)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("5/Cut52:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("5/Cut53:position")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("5/Cut54:position")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_whkkm"]
+resource_name = "cutscene"
+length = 10.966666
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("1:visible")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.02),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [true, false]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("2:visible")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 1.02, 3.02),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("3:visible")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 3.02, 4.98),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("4:visible")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 4.96, 6.06),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("5:visible")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0, 6.06, 9.5768),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [false, true, false]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("6:visible")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0, 9.5768),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [false, true]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("2/Cut22(1):position")
+tracks/6/interp = 2
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(1.03, 1.22, 1.4, 1.5666667, 1.7566668, 1.9366667, 2.1, 2.29, 2.4699998, 2.6366668, 2.8266668, 3.0066667),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(4, -3), Vector2(-2, 0), Vector2(0, 0), Vector2(4, -3), Vector2(-2, 0), Vector2(0, 0), Vector2(4, -3), Vector2(-2, 0), Vector2(0, 0), Vector2(4, -3), Vector2(-2, 0)]
+}
+tracks/7/type = "value"
+tracks/7/imported = false
+tracks/7/enabled = true
+tracks/7/path = NodePath("3/Cut31:position")
+tracks/7/interp = 2
+tracks/7/loop_wrap = true
+tracks/7/keys = {
+"times": PackedFloat32Array(3, 4.1, 5.1666665),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(-16, 0), Vector2(-16, -12), Vector2(-16, 0)]
+}
+tracks/8/type = "value"
+tracks/8/imported = false
+tracks/8/enabled = true
+tracks/8/path = NodePath("4/Cut42:position")
+tracks/8/interp = 2
+tracks/8/loop_wrap = true
+tracks/8/keys = {
+"times": PackedFloat32Array(4.988333, 5.1183333, 5.275, 5.4416666, 5.6, 5.73, 5.886667, 6.0533333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-8.600006, 19.349998), Vector2(-13.000001, 20), Vector2(-8, 21.000002), Vector2(-10, 25), Vector2(-8.600006, 19.349998), Vector2(-13.000001, 20), Vector2(-8, 21.000002), Vector2(-10, 25)]
+}
+tracks/9/type = "value"
+tracks/9/imported = false
+tracks/9/enabled = true
+tracks/9/path = NodePath("5/Cut55:position")
+tracks/9/interp = 1
+tracks/9/loop_wrap = true
+tracks/9/keys = {
+"times": PackedFloat32Array(6.06, 6.58, 7.05, 7.62, 8.13, 8.68, 9.23),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-42, 34), Vector2(14, -6), Vector2(-42, 57), Vector2(44, 9), Vector2(-6, 63), Vector2(37, -20), Vector2(-10, 55)]
+}
+tracks/10/type = "value"
+tracks/10/imported = false
+tracks/10/enabled = true
+tracks/10/path = NodePath("5/Cut52:position")
+tracks/10/interp = 1
+tracks/10/loop_wrap = true
+tracks/10/keys = {
+"times": PackedFloat32Array(6.58, 7.05),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-56, 63)]
+}
+tracks/11/type = "value"
+tracks/11/imported = false
+tracks/11/enabled = true
+tracks/11/path = NodePath("5/Cut53:position")
+tracks/11/interp = 1
+tracks/11/loop_wrap = true
+tracks/11/keys = {
+"times": PackedFloat32Array(7.62, 8.13),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-50, 54)]
+}
+tracks/12/type = "value"
+tracks/12/imported = false
+tracks/12/enabled = true
+tracks/12/path = NodePath("5/Cut54:position")
+tracks/12/interp = 1
+tracks/12/loop_wrap = true
+tracks/12/keys = {
+"times": PackedFloat32Array(8.69, 9.23),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-47, 75)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_1t71p"]
+_data = {
+&"RESET": SubResource("Animation_qdjl1"),
+&"cutscene": SubResource("Animation_whkkm")
+}
+
+[sub_resource type="Animation" id="Animation_i5weg"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_ovbub"]
+resource_name = "fade"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:modulate")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_1br2g"]
+_data = {
+&"RESET": SubResource("Animation_i5weg"),
+&"fade": SubResource("Animation_ovbub")
+}
+
+[node name="cutscene3" type="Node2D" unique_id=20543167]
+
+[node name="1" type="Node2D" parent="." unique_id=648451266]
+
+[node name="Cut1" type="Sprite2D" parent="1" unique_id=274881208]
+position = Vector2(3, 0)
+texture = ExtResource("1_sjd2v")
+
+[node name="2" type="Node2D" parent="." unique_id=1294726668]
+visible = false
+position = Vector2(3, 0)
+
+[node name="Cut21(1)" type="Sprite2D" parent="2" unique_id=834253195]
+visible = false
+texture = ExtResource("2_0j7l7")
+
+[node name="Cut21Fixed" type="Sprite2D" parent="2" unique_id=1314861510]
+texture = ExtResource("3_73aj7")
+
+[node name="Cut22(1)" type="Sprite2D" parent="2" unique_id=252859143]
+texture = ExtResource("4_5nu0j")
+
+[node name="3" type="Node2D" parent="." unique_id=74629545]
+visible = false
+position = Vector2(3, 0)
+
+[node name="Cut32Fixed" type="Sprite2D" parent="3" unique_id=1298318109]
+position = Vector2(-5, -1)
+texture = ExtResource("5_dt54q")
+
+[node name="Cut31" type="Sprite2D" parent="3" unique_id=2146517779]
+position = Vector2(-16, 0)
+texture = ExtResource("6_ibip4")
+
+[node name="4" type="Node2D" parent="." unique_id=1031654474]
+visible = false
+position = Vector2(3, 0)
+
+[node name="Cut41" type="Sprite2D" parent="4" unique_id=48704353]
+position = Vector2(-8.600006, 19.349998)
+scale = Vector2(1.63, 1.63)
+texture = ExtResource("7_txj3h")
+
+[node name="Cut42" type="Sprite2D" parent="4" unique_id=830273862]
+position = Vector2(-8.600006, 19.349998)
+scale = Vector2(1.63, 1.63)
+texture = ExtResource("8_0642d")
+
+[node name="5" type="Node2D" parent="." unique_id=1083301168]
+visible = false
+position = Vector2(3, 0)
+
+[node name="Cut51" type="Sprite2D" parent="5" unique_id=1015817867]
+texture = ExtResource("9_llbu8")
+
+[node name="Cut52" type="Sprite2D" parent="5" unique_id=1083276800]
+texture = ExtResource("10_1jqek")
+
+[node name="Cut53" type="Sprite2D" parent="5" unique_id=1217415048]
+texture = ExtResource("11_dm620")
+
+[node name="Cut54" type="Sprite2D" parent="5" unique_id=1968844154]
+texture = ExtResource("12_k5oc1")
+
+[node name="Cut55" type="Sprite2D" parent="5" unique_id=1680068315]
+position = Vector2(-42, 34)
+texture = ExtResource("13_w5ehh")
+
+[node name="6" type="Node2D" parent="." unique_id=1551154345]
+visible = false
+position = Vector2(3, 0)
+
+[node name="Cut6" type="Sprite2D" parent="6" unique_id=1641677140]
+texture = ExtResource("14_ix33r")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1133715805]
+zoom = Vector2(8, 8)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1885948726]
+libraries/ = SubResource("AnimationLibrary_1t71p")
+autoplay = &"cutscene"
+speed_scale = 0.8
+script = ExtResource("15_mxjdl")
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="." unique_id=2017767035]
+root_node = NodePath("../6/Cut6")
+libraries/ = SubResource("AnimationLibrary_1br2g")
+script = ExtResource("16_ch70d")
+
+[connection signal="animation_finished" from="AnimationPlayer" to="AnimationPlayer" method="_on_animation_finished"]
+[connection signal="animation_finished" from="AnimationPlayer2" to="AnimationPlayer2" method="_on_animation_finished"]

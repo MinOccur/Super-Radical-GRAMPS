@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://c6mymrvckt6x6"]
+
+[ext_resource type="Script" uid="uid://c2e3gr4mtgv4k" path="res://scripts/grandpamovement.gd" id="1_ycr7h"]
+[ext_resource type="Texture2D" uid="uid://1rml1xww1t" path="res://sprite/State/Oldman/oldmanblindidlefixed.png" id="2_n4sbi"]
+[ext_resource type="Texture2D" uid="uid://0j2nrygujaeb" path="res://sprite/State/Oldman/oldmanblindwalkfixed.png" id="3_nb2hi"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mckhq"]
+atlas = ExtResource("2_n4sbi")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_e6kpd"]
+atlas = ExtResource("2_n4sbi")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ivvp0"]
+atlas = ExtResource("3_nb2hi")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fp54m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mckhq")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_e6kpd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ivvp0")
+}],
+"loop": 1,
+"name": &"walk",
+"speed": 3.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qkwuy"]
+size = Vector2(9, 22)
+
+[node name="Grandpa" type="CharacterBody2D" unique_id=1500753914]
+script = ExtResource("1_ycr7h")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=609500334]
+position = Vector2(4, -14)
+sprite_frames = SubResource("SpriteFrames_fp54m")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1087222271]
+position = Vector2(2.5, -12)
+shape = SubResource("RectangleShape2D_qkwuy")

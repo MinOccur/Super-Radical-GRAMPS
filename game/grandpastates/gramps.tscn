@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://dqqv1ei6wdobq"]
+
+[ext_resource type="Script" uid="uid://1yvun1oym1wd" path="res://scripts/grampsmovement.gd" id="1_jkn6j"]
+[ext_resource type="Texture2D" uid="uid://do8j1flu0h2k3" path="res://sprite/State/gramps/grampsidle.png" id="2_ei5c0"]
+[ext_resource type="Texture2D" uid="uid://maqffqvlgtlw" path="res://sprite/State/gramps/grampsrun1.png" id="3_qmj7h"]
+[ext_resource type="Texture2D" uid="uid://pcjqk3217lep" path="res://sprite/State/gramps/grampsrun2_4fix.png" id="4_ug4ow"]
+[ext_resource type="Texture2D" uid="uid://c54k34jnhhw0g" path="res://sprite/State/gramps/grampskate.png" id="5_tq3qo"]
+[ext_resource type="Texture2D" uid="uid://c2veixms07gtg" path="res://sprite/State/gramps/grampsdeath.png" id="6_ei5c0"]
+[ext_resource type="AudioStream" uid="uid://bvbitnm64alnb" path="res://audio/sound/skatejump.mp3" id="7_ug4ow"]
+[ext_resource type="AudioStream" uid="uid://yv1kfc3grmr6" path="res://audio/sound/jump.mp3" id="8_tq3qo"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fp54m"]
+size = Vector2(9, 22)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_qkwuy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ei5c0")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_qmj7h")
+}],
+"loop": 1,
+"name": &"jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("3_qmj7h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_ug4ow")
+}],
+"loop": 1,
+"name": &"run",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("5_tq3qo")
+}],
+"loop": 1,
+"name": &"skate",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fp54m"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("6_ei5c0")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Gramps" type="CharacterBody2D" unique_id=337268012]
+collision_layer = 4
+script = ExtResource("1_jkn6j")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1539158887]
+position = Vector2(-1.5, 2)
+shape = SubResource("RectangleShape2D_fp54m")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=755493845]
+sprite_frames = SubResource("SpriteFrames_qkwuy")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="Death" type="AnimatedSprite2D" parent="." unique_id=1754466040]
+visible = false
+sprite_frames = SubResource("SpriteFrames_fp54m")
+
+[node name="skatejump" type="AudioStreamPlayer" parent="." unique_id=1571116931]
+stream = ExtResource("7_ug4ow")
+pitch_scale = 1.42
+
+[node name="jump" type="AudioStreamPlayer" parent="." unique_id=511283632]
+stream = ExtResource("8_tq3qo")
+pitch_scale = 1.56

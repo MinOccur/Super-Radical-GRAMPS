@@ -1,0 +1,322 @@
+[gd_scene format=3 uid="uid://d0j7g78axtxkk"]
+
+[ext_resource type="Texture2D" uid="uid://dyt25kbtddqov" path="res://sprite/Cutscenes/Cutscene2/cut1_2.png" id="1_y1lvn"]
+[ext_resource type="Texture2D" uid="uid://df5q7nn1jnghq" path="res://sprite/Cutscenes/Cutscene2/Cut1_1.png" id="2_gircj"]
+[ext_resource type="Script" uid="uid://dndwovfangpce" path="res://scripts/Animation/animation_player_1.gd" id="3_rkov2"]
+[ext_resource type="Texture2D" uid="uid://bvnh5j4robebb" path="res://sprite/Cutscenes/Cutscene2/cut2_2.png" id="4_5qsfc"]
+[ext_resource type="Texture2D" uid="uid://bvoyf6nt3nigh" path="res://sprite/Cutscenes/Cutscene2/cut2_1.png" id="5_adfjt"]
+[ext_resource type="Texture2D" uid="uid://mr8vb8wl5q83" path="res://sprite/title/BackgroundTitle2.png" id="6_7rf3n"]
+[ext_resource type="Script" uid="uid://v0jqfd3n7ks4" path="res://scripts/Animation/animation_player_2.gd" id="7_gircj"]
+
+[sub_resource type="Animation" id="Animation_ub57h"]
+resource_name = "Cutscene1"
+length = 1.6666666
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("animation1/Cut1_1:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.26666668, 0.53333336, 0.76666665, 1.0333333, 1.3, 1.5666666),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-3, -4), Vector2(-9, -4), Vector2(0, -4), Vector2(-9, -4), Vector2(0, -4), Vector2(-9, -4), Vector2(0, -4)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("animation1/Cut1_2:position")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0.0009999999, 0.19483472, 0.39677632, 0.56666666, 0.7686083, 0.9333333, 1.1352749, 1.3051652, 1.5071069),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-13, 0), Vector2(11, 0), Vector2(-13, 0), Vector2(11, 0), Vector2(-13, 0), Vector2(11, 0), Vector2(-13, 0), Vector2(11, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Camera2D:position")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.25848526, 0.5129317, 0.8, 1.0544465, 1.3, 1.5544465),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, -4), Vector2(1, 8), Vector2(0, -4), Vector2(1, 8), Vector2(0, -4), Vector2(1, 8)]
+}
+
+[sub_resource type="Animation" id="Animation_am8hb"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("animation1/Cut1_1:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-3, -4)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("animation1/Cut1_2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("Camera2D:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_sg65s"]
+_data = {
+&"Cutscene1": SubResource("Animation_ub57h"),
+&"RESET": SubResource("Animation_am8hb")
+}
+
+[sub_resource type="Animation" id="Animation_70d1b"]
+resource_name = "Cutscene2"
+length = 2.9333334
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("animation2/Cut2_1:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.9410479),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.22500001, 0.22222221)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("animation2/Cut2_1:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.9410479),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(-7, 15)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("animation2/Cut2_1:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0.0009999999, 0.9491255),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 1), Color(1, 1, 1, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Camera2D:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0.9450867),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Camera2D:zoom")
+tracks/4/interp = 2
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0.9450867, 2.8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(8.5, 8.5), Vector2(60, 60)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Camera2D:position")
+tracks/5/interp = 2
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0.9491255, 2.8),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(-9, 17)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("animation2/BackgroundTitle2:modulate")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0, 1.346062, 2.8000417),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 0), Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_ea8am"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("animation2/Cut2_1:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("animation2/Cut2_1:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("animation2/Cut2_1:modulate")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 1)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("Camera2D:offset")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/4/type = "value"
+tracks/4/imported = false
+tracks/4/enabled = true
+tracks/4/path = NodePath("Camera2D:zoom")
+tracks/4/interp = 1
+tracks/4/loop_wrap = true
+tracks/4/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(8.5, 8.5)]
+}
+tracks/5/type = "value"
+tracks/5/imported = false
+tracks/5/enabled = true
+tracks/5/path = NodePath("Camera2D:position")
+tracks/5/interp = 1
+tracks/5/loop_wrap = true
+tracks/5/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/6/type = "value"
+tracks/6/imported = false
+tracks/6/enabled = true
+tracks/6/path = NodePath("animation2/BackgroundTitle2:modulate")
+tracks/6/interp = 1
+tracks/6/loop_wrap = true
+tracks/6/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_qhw8u"]
+_data = {
+&"Cutscene2": SubResource("Animation_70d1b"),
+&"RESET": SubResource("Animation_ea8am")
+}
+
+[node name="Cutscene2" type="Node2D" unique_id=1341765817]
+
+[node name="animation1" type="Node2D" parent="." unique_id=1274719028]
+position = Vector2(1, 1)
+
+[node name="Cut1_2" type="Sprite2D" parent="animation1" unique_id=914422265]
+texture = ExtResource("1_y1lvn")
+
+[node name="Cut1_1" type="Sprite2D" parent="animation1" unique_id=458819478]
+position = Vector2(-3, -4)
+texture = ExtResource("2_gircj")
+
+[node name="AnimationPlayer1" type="AnimationPlayer" parent="." unique_id=1820268956]
+libraries/ = SubResource("AnimationLibrary_sg65s")
+autoplay = &"Cutscene1"
+script = ExtResource("3_rkov2")
+
+[node name="Timer" type="Timer" parent="AnimationPlayer1" unique_id=1168585813]
+wait_time = 0.136
+
+[node name="animation2" type="Node2D" parent="." unique_id=424676942]
+visible = false
+
+[node name="Cut2_2" type="Sprite2D" parent="animation2" unique_id=1702389442]
+position = Vector2(1, 1)
+texture = ExtResource("4_5qsfc")
+
+[node name="Cut2_1" type="Sprite2D" parent="animation2" unique_id=1712525216]
+position = Vector2(1, 1)
+texture = ExtResource("5_adfjt")
+
+[node name="BackgroundTitle2" type="Sprite2D" parent="animation2" unique_id=233121473]
+visible = false
+modulate = Color(0, 0, 0, 1)
+position = Vector2(2, 1)
+texture = ExtResource("6_7rf3n")
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="." unique_id=2058920897]
+libraries/ = SubResource("AnimationLibrary_qhw8u")
+script = ExtResource("7_gircj")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1662470523]
+zoom = Vector2(8.5, 8.5)
+
+[connection signal="animation_finished" from="AnimationPlayer1" to="AnimationPlayer1" method="_on_animation_finished"]
+[connection signal="animation_finished" from="AnimationPlayer2" to="AnimationPlayer2" method="_on_animation_finished"]

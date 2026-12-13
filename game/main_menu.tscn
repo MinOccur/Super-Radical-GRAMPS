@@ -1,0 +1,368 @@
+[gd_scene format=3 uid="uid://76rontnjfq0p"]
+
+[ext_resource type="Script" uid="uid://db034hperdqhf" path="res://scripts/main_menu.gd" id="1_2gctw"]
+[ext_resource type="Texture2D" uid="uid://mr8vb8wl5q83" path="res://sprite/title/BackgroundTitle2.png" id="2_ay3dt"]
+[ext_resource type="AudioStream" uid="uid://d08cfo0e13810" path="res://audio/sound/fart1.mp3" id="2_t606k"]
+[ext_resource type="AudioStream" uid="uid://n04drwjc2012" path="res://audio/sound/fart2.mp3" id="3_7k2rn"]
+[ext_resource type="Texture2D" uid="uid://d4ccig4tnc7o1" path="res://sprite/title/GrampsTitle2.png" id="3_16tb2"]
+[ext_resource type="Texture2D" uid="uid://buro83ar4tqbe" path="res://sprite/title/OldmanTitle2.png" id="4_didrf"]
+[ext_resource type="AudioStream" uid="uid://cf7474qyeo2q2" path="res://audio/sound/fart3.mp3" id="4_wr6kv"]
+[ext_resource type="AudioStream" uid="uid://bmxfqucxlj6co" path="res://audio/sound/fart4.mp3" id="5_6xmkl"]
+[ext_resource type="Texture2D" uid="uid://qtr1vj6fmhbj" path="res://sprite/title/OldmanArmTitle.png" id="5_nd5rl"]
+[ext_resource type="Texture2D" uid="uid://c1fysaqg8f2jg" path="res://sprite/title/SuperRadicalTitle.png" id="6_v58ko"]
+[ext_resource type="Texture2D" uid="uid://bd2y38ot7ih6q" path="res://sprite/title/Buttons/newplay1.png" id="11_ay3dt"]
+[ext_resource type="Texture2D" uid="uid://blys0y2gct4ev" path="res://sprite/title/Buttons/newplay2.png" id="12_16tb2"]
+[ext_resource type="Texture2D" uid="uid://bedt6my4x4ioy" path="res://sprite/title/Buttons/newfart1.png" id="13_didrf"]
+[ext_resource type="Texture2D" uid="uid://b6wka7al4elqj" path="res://sprite/title/Buttons/newfart2.png" id="14_nd5rl"]
+[ext_resource type="AudioStream" uid="uid://cgqiapclwrq4g" path="res://audio/music/MainMenu.mp3" id="15_16tb2"]
+[ext_resource type="FontFile" uid="uid://dwter4k6ls5gs" path="res://Yes-Regular.ttf" id="16_didrf"]
+
+[sub_resource type="Animation" id="Animation_ay3dt"]
+resource_name = "MainMenu"
+length = 6.0333333
+
+[sub_resource type="Animation" id="Animation_16tb2"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("OldmanTitle2:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("OldmanTitle2:position")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, -1.9073486e-06)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("OldmanArmTitle:position")
+tracks/2/interp = 1
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("OldmanArmTitle:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.0]
+}
+
+[sub_resource type="Animation" id="Animation_didrf"]
+resource_name = "oldman"
+length = 1.2666667
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("OldmanTitle2:scale")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.6333333, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1, 0.93333334), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("OldmanTitle2:position")
+tracks/1/interp = 2
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.6333333, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -1.9073486e-06), Vector2(0, 7), Vector2(0, -1.9073486e-06)]
+}
+tracks/2/type = "value"
+tracks/2/imported = false
+tracks/2/enabled = true
+tracks/2/path = NodePath("OldmanArmTitle:position")
+tracks/2/interp = 2
+tracks/2/loop_wrap = true
+tracks/2/keys = {
+"times": PackedFloat32Array(0, 0.62, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 7), Vector2(0, 0)]
+}
+tracks/3/type = "value"
+tracks/3/imported = false
+tracks/3/enabled = true
+tracks/3/path = NodePath("OldmanArmTitle:rotation")
+tracks/3/interp = 1
+tracks/3/loop_wrap = true
+tracks/3/keys = {
+"times": PackedFloat32Array(0, 0.6192013, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [0.0, -0.034906585, 0.0]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_nd5rl"]
+_data = {
+&"MainMenu": SubResource("Animation_ay3dt"),
+&"RESET": SubResource("Animation_16tb2"),
+&"oldman": SubResource("Animation_didrf")
+}
+
+[sub_resource type="Animation" id="Animation_nd5rl"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SuperRadicalTitle:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SuperRadicalTitle:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.017453292]
+}
+
+[sub_resource type="Animation" id="Animation_v58ko"]
+resource_name = "SuperRad"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("SuperRadicalTitle:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.5032917, 0.96666664),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 3), Vector2(0, 0)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("SuperRadicalTitle:rotation")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.96693015),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [0.017453292, -0.017453292]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_w7yem"]
+_data = {
+&"RESET": SubResource("Animation_nd5rl"),
+&"SuperRad": SubResource("Animation_v58ko")
+}
+
+[sub_resource type="Animation" id="Animation_d5nyb"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("art/GrampsTitle2:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.06981317]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("art/GrampsTitle2:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_lwci2"]
+resource_name = "gramp"
+length = 0.26666668
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("art/GrampsTitle2:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.23333335),
+"transitions": PackedFloat32Array(1, 1),
+"update": 1,
+"values": [0.06981317, -0.06981317]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("art/GrampsTitle2:scale")
+tracks/1/interp = 0
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.12201011, 0.23333333),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 1,
+"values": [Vector2(1, 1), Vector2(1, 0.8), Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_k2o5e"]
+_data = {
+&"RESET": SubResource("Animation_d5nyb"),
+&"gramp": SubResource("Animation_lwci2")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_qkwuy"]
+line_spacing = 0.0
+font = ExtResource("16_didrf")
+font_size = 4
+font_color = Color(0, 0, 0, 1)
+
+[node name="MainMenu" type="Node2D" unique_id=1607150999]
+script = ExtResource("1_2gctw")
+
+[node name="art" type="Node" parent="." unique_id=734559392]
+
+[node name="BackgroundTitle2" type="Sprite2D" parent="art" unique_id=723913025]
+texture = ExtResource("2_ay3dt")
+
+[node name="GrampsTitle2" type="Sprite2D" parent="art" unique_id=939083063]
+rotation = 0.06981317
+texture = ExtResource("3_16tb2")
+
+[node name="OldmanTitle2" type="Sprite2D" parent="art" unique_id=1368123194]
+position = Vector2(0, -1.9073486e-06)
+texture = ExtResource("4_didrf")
+
+[node name="OldmanArmTitle" type="Sprite2D" parent="art" unique_id=1618417331]
+texture = ExtResource("5_nd5rl")
+
+[node name="SuperRadicalTitle" type="Sprite2D" parent="art" unique_id=922036030]
+rotation = 0.017453292
+texture = ExtResource("6_v58ko")
+
+[node name="grandpalookingcool" type="AnimationPlayer" parent="art" unique_id=927918453]
+libraries/ = SubResource("AnimationLibrary_nd5rl")
+autoplay = &"oldman"
+
+[node name="superrad" type="AnimationPlayer" parent="art" unique_id=194840409]
+libraries/ = SubResource("AnimationLibrary_w7yem")
+autoplay = &"SuperRad"
+
+[node name="gramps" type="AnimationPlayer" parent="art" unique_id=1334878644]
+root_node = NodePath("../..")
+libraries/ = SubResource("AnimationLibrary_k2o5e")
+autoplay = &"gramp"
+speed_scale = 4.0
+
+[node name="fart1" type="AudioStreamPlayer" parent="." unique_id=1808050053]
+stream = ExtResource("2_t606k")
+volume_db = 2.0
+
+[node name="fart2" type="AudioStreamPlayer" parent="." unique_id=2122313637]
+stream = ExtResource("3_7k2rn")
+volume_db = 2.0
+
+[node name="fart3" type="AudioStreamPlayer" parent="." unique_id=1163914681]
+stream = ExtResource("4_wr6kv")
+volume_db = 2.0
+
+[node name="fart4" type="AudioStreamPlayer" parent="." unique_id=1131418979]
+stream = ExtResource("5_6xmkl")
+volume_db = 2.0
+
+[node name="Button manager" type="Control" parent="." unique_id=1355686181]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="play" type="TextureButton" parent="Button manager" unique_id=1956245550]
+z_index = 1
+layout_mode = 0
+offset_left = -80.0
+offset_top = -7.0
+offset_right = -23.0
+offset_bottom = 20.0
+texture_normal = ExtResource("11_ay3dt")
+texture_pressed = ExtResource("12_16tb2")
+texture_hover = ExtResource("12_16tb2")
+
+[node name="fart" type="TextureButton" parent="Button manager" unique_id=1696058257]
+z_index = 1
+layout_mode = 0
+offset_left = -80.0
+offset_top = 21.0
+offset_right = -32.0
+offset_bottom = 44.0
+texture_normal = ExtResource("13_didrf")
+texture_pressed = ExtResource("14_nd5rl")
+texture_hover = ExtResource("14_nd5rl")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1989754048]
+z_index = 2
+position = Vector2(1, -2)
+zoom = Vector2(7.5, 7.5)
+
+[node name="MainMenu" type="AudioStreamPlayer" parent="." unique_id=1140831271]
+stream = ExtResource("15_16tb2")
+volume_db = -1.0
+pitch_scale = 1.67
+autoplay = true
+
+[node name="Label" type="Label" parent="." unique_id=1626505468]
+visible = false
+z_index = 3
+offset_left = -24.0
+offset_top = 31.0
+offset_right = 16.0
+offset_bottom = 54.0
+text = "arrows keys to move
+z to interact"
+label_settings = SubResource("LabelSettings_qkwuy")
+
+[connection signal="pressed" from="Button manager/play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="Button manager/fart" to="." method="_on_fart_pressed"]
