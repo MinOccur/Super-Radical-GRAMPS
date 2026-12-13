@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://cufshgela7qkv"]
+
+[ext_resource type="Script" uid="uid://n2k5vwplk8jj" path="res://scripts/die.gd" id="1_bdpdo"]
+[ext_resource type="AudioStream" uid="uid://c1mrmok0g2kdh" path="res://audio/sound/ow.mp3" id="2_dfoxv"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qkwuy"]
+
+[node name="Deathzone" type="Area2D" unique_id=80470952]
+collision_mask = 4
+script = ExtResource("1_bdpdo")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=768826548]
+shape = SubResource("RectangleShape2D_qkwuy")
+
+[node name="Timer" type="Timer" parent="." unique_id=78161559]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=640892483]
+stream = ExtResource("2_dfoxv")
+pitch_scale = 0.6
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
